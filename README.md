@@ -3,5 +3,5 @@ Monte Carlo comparison of three tokenized equity architectures.
 ## Installation and Reproduction
 Please refer to the README in each model folder for dependencies, parameter settings, execution instructions, and output descriptions.
 - [Custodian-Backed Tracker](Custodian-backed%20tracker/README.md)
-- [Native On-chain Equity Registry](native_onchain/README.md)
+- [Native On-chain Equity Registry](native-on-chain-equity-registry/README.md)
 - [Central Securities Depository](central_depository/README.md)
