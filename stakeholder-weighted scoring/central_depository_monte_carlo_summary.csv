@@ -1,0 +1,6 @@
+Model,Scenario,Average Settlement Time (s)_Mean,Failed Settlement Rate (%)_Mean,Average Transaction Cost per Successful Settlement (USD)_Mean,Compliance Rejection Rate (%)_Mean,Secondary Market Trading Volume (shares)_Mean,Bid-Ask Spread (%)_Mean
+Central-Depository Model,Baseline,325.017487,0,1.6,0,423333.25,1.120135
+Central-Depository Model,High Trading Volume,1071.762527,0.373292,1.605995,0,420168.258,1.116689
+Central-Depository Model,Policy Change,325.021571,0.123905,1.601985,12.444172,323667.884,1.004561
+Central-Depository Model,Operational Failure,1106.617945,0.749632,1.612085,0,416989.438,1.113214
+Central-Depository Model,Market Stress,325.014342,0.12344,1.601978,0,422288.324,1.348413

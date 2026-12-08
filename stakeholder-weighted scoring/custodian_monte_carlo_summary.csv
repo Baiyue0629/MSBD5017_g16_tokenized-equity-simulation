@@ -1,0 +1,6 @@
+Model,Scenario,Average Settlement Time (s)_Mean,Failed Settlement Rate (%)_Mean,Average Transaction Cost per Successful Settlement (USD)_Mean,Compliance Rejection Rate (%)_Mean,Secondary Market Trading Volume (shares)_Mean,Bid-Ask Spread (%)_Mean
+Custodian-Backed Tracker,Baseline,4.012499,0,3.384314,0,422887.008,1.119651
+Custodian-Backed Tracker,High Trading Volume,4.160044,1.498336,3.38449,0,410340.244,1.105905
+Custodian-Backed Tracker,Policy Change,4.012136,0.501467,3.383787,12.0045,324154.324,1.005165
+Custodian-Backed Tracker,Operational Failure,6.033316,2.997412,3.384387,0,397878.646,1.092043
+Custodian-Backed Tracker,Market Stress,4.012499,0.499616,3.392383,0,418669.79,1.343698

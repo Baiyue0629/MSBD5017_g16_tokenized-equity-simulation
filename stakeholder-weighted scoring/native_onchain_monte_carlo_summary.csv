@@ -1,0 +1,6 @@
+Model,Scenario,Average Settlement Time (s)_Mean,Failed Settlement Rate (%)_Mean,Average Transaction Cost per Successful Settlement (USD)_Mean,Compliance Rejection Rate (%)_Mean,Secondary Market Trading Volume (shares)_Mean,Bid-Ask Spread (%)_Mean
+Native On-chain Equity Registry,Baseline,4.012504,0,0.204798,0,423021.662,1.119797
+Native On-chain Equity Registry,High Trading Volume,4.198237,1.499988,0.72504,0,410433.114,1.106008
+Native On-chain Equity Registry,Policy Change,4.012124,0.497913,0.204237,12.444188,320887.35,1.001098
+Native On-chain Equity Registry,Operational Failure,6.033345,3.000536,0.245755,0,398053.834,1.092239
+Native On-chain Equity Registry,Market Stress,4.012504,0.497516,0.205822,0,418795.388,1.343862
