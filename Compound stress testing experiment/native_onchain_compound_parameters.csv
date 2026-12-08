@@ -1,0 +1,9 @@
+Scenario,Orders per Scenario,Runs per Scenario,Random Seeds,Arrival Rate (tx/s),Investor Eligibility Ratio (%),Normal Network Capacity (tx/s),Capacity Multiplier,Effective Network Capacity (tx/s),Transaction Failure Probability (%),False Rejection Probability (%),Market Depth (shares),Spread Multiplier,Underlying Stock Price Volatility (%),Additional Operational Delay (s),Scenario Set Version
+Baseline,50000,500,1-500,20.0,100.0,100.0,1.0,100.0,0.0,0.0,20000.0,1.0,0.0,0.0,2
+High Trading Volume,50000,500,1-500,95.0,100.0,100.0,1.0,100.0,1.5,0.0,20000.0,1.0,0.0,0.0,2
+Policy Change,50000,500,1-500,20.0,88.0,100.0,1.0,100.0,0.5,0.5,20000.0,1.0,0.0,0.0,2
+Operational Failure,50000,500,1-500,20.0,100.0,100.0,0.5,50.0,3.0,0.0,20000.0,1.0,0.0,2.0,2
+Market Stress,50000,500,1-500,20.0,100.0,100.0,1.0,100.0,0.5,0.0,14000.0,1.25,1.0,0.0,2
+Compound 1 - High Volume + Market Stress,50000,500,1-500,95.0,100.0,100.0,1.0,100.0,1.5,0.0,14000.0,1.25,1.0,0.0,2
+Compound 2 - High Volume + Operational Failure,50000,500,1-500,95.0,100.0,100.0,0.5,50.0,3.0,0.0,20000.0,1.0,0.0,2.0,2
+Compound 3 - Operational Failure + Market Stress,50000,500,1-500,20.0,100.0,100.0,0.5,50.0,3.0,0.0,14000.0,1.25,1.0,2.0,2
