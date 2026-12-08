@@ -13,11 +13,9 @@ This directory consists of the following files:
 |`stakeholder_weighted_score.py`|Main script for computing the stakeholder-weighted scores|
 
 Feel free to edit the numbers in the CSV files, or directly copy the numeric outputs from the simulation engines. However, note the following points:  
-<ul class="warning">
-    <li>DO NOT edit the model names and scenario names.</li>
-    <li>DO NOT place other CSV files with the word "summary" in their names into the same directory. The program automatically reads all CSV files with the word "summary".</li>
-    <li>AVOID directly copying the CSV files from the simulation outputs into this directory, as the format of the simulation outputs may be incompatible with the script.</li>
-</ul>
+* DO NOT edit the model names and scenario names.
+* DO NOT place other CSV files with the word "summary" in their names into the same directory. The program automatically reads all CSV files with the word "summary".
+* AVOID directly copying the CSV files from the simulation outputs into this directory, as the format of the simulation outputs may be incompatible with the script.
 
 ## 3. System Requirements
 Python 3.8+ with the following libraries are required:
@@ -39,14 +37,3 @@ Two CSV files are generated:
 |------|-------------|
 |`stakeholder_overall_ranking.csv`|Weighted scores for each stakeholder with ranking of each model, averaged across all scenarios|
 |`stakeholder_scores_by_scenario.csv`|Stakeholder-weighted scores of each scenario|
-
-<style>
-    ul.warning {
-        list-style: None;
-    }
-
-    ul.warning>li:before {
-        content: "⚠️";
-        padding-right: 5px;
-    }
-</style>
